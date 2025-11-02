@@ -1,0 +1,29 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Start') {
+            steps {
+                echo 'Pipeline has started!'
+            }
+        }
+
+        stage('Build') {
+            steps {
+                echo 'Building the project...'
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo 'Running tests...'
+            }
+        }
+
+        stage('End') {
+            steps {
+                echo 'Pipeline has finished!'
+            }
+        }
+    }
+}
